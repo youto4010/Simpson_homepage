@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Simpson合同会社</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+    <script src="https://yubinbango.github.io/yubinbango/yubinbango.js" charset="UTF-8"></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Simpson合同会社</div>
+        <button class="menu-btn" id="openMenu">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <div class="nav-overlay" id="navOverlay">
+        <div class="nav-header">
+            <div class="logo">Simpson合同会社</div>
+            <button class="menu-btn" id="closeMenu" style="color: white;">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="nav-items">
+            <a href="index.html#mission" class="nav-link">Mission / ミッション</a>
+            <a href="index.html#vision" class="nav-link">Vision / ビジョン</a>
+            <a href="index.html#services" class="nav-link">Services / 事業紹介</a>
+            <a href="index.html#products" class="nav-link">Products / 取り扱い商品</a>
+            <a href="index.html#company" class="nav-link">Company / 会社概要</a>
+            <a href="contact.html">Contact / お問い合わせ</a>
+        </nav>
+    </div>
+
+    <div class="hero" style="height: 25vh;">
+        <h1>Contact</h1>
+        <p>お問い合わせ</p>
+    </div>
+
+    <main style="padding: 20px 5%;">
+        <div class="contact-container">
+            <form id="contactForm" class="h-adr" novalidate>
+                <span class="p-country-name" style="display:none;">Japan</span>
+                
+                <div class="form-group">
+                    <label>会社名</label>
+                    <input type="text" name="company" placeholder="例：Simpson合同会社">
+                </div>
+
+                <div class="form-group">
+                    <label>部署名</label>
+                    <input type="text" name="department" placeholder="例：IT推進部">
+                </div>
+
+                <div class="form-group" data-required>
+                    <label>氏名<span class="required">必須</span></label>
+                    <input type="text" name="fullname" placeholder="山田 太郎">
+                    <span class="error-message">氏名を入力してください</span>
+                </div>
+
+                <div class="form-group" data-required>
+                    <label>メールアドレス<span class="required">必須</span></label>
+                    <input type="email" name="email" placeholder="example@simpson.jp">
+                    <span class="error-message">有効なメールアドレスを入力してください</span>
+                </div>
+
+                <div class="form-group" data-required>
+                    <label>電話番号<span class="required">必須</span></label>
+                    <input type="tel" name="tel" placeholder="09012345678">
+                    <span class="error-message">電話番号を入力してください</span>
+                </div>
+
+                <div class="form-group" data-required>
+                    <label>郵便番号<span class="required">必須</span></label>
+                    <input type="text" name="zip" class="p-postal-code" size="8" maxlength="8" placeholder="1234567（ハイフンなし）">
+                    <span class="error-message">郵便番号を入力してください</span>
+                </div>
+
+                <div class="address-group">
+                    <div class="form-group" data-required>
+                        <label>都道府県<span class="required">必須</span></label>
+                        <input type="text" name="pref" class="p-region" placeholder="〇〇県">
+                        <span class="error-message">都道府県を入力してください</span>
+                    </div>
+                    <div class="form-group" data-required>
+                        <label>市区町村・番地<span class="required">必須</span></label>
+                        <input type="text" name="city" class="p-locality p-street-address" placeholder="△△市▢▢町XXX">
+                        <span class="error-message">市区町村・番地を入力してください</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>建物名</label>
+                    <input type="text" name="building" placeholder="☆☆ビル 1F">
+                </div>
+
+                <div class="form-group" data-required>
+                    <label>お問い合わせ件名<span class="required">必須</span></label>
+                    <input type="text" name="subject" placeholder="IT導入支援について">
+                    <span class="error-message">件名を入力してください</span>
+                </div>
+
+                <div class="form-group" data-required>
+                    <label>お問い合わせ内容<span class="required">必須</span></label>
+                    <textarea name="message" rows="6" placeholder="ご相談内容の詳細をご記入ください"></textarea>
+                    <span class="error-message">お問い合わせ内容を入力してください</span>
+                </div>
+
+                <button type="submit" class="submit-btn">送信する</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Simpson LLC. All Rights Reserved.</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
